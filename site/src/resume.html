@@ -106,11 +106,11 @@
 
     /* ---- ATS-preferred format on print / Save as PDF ---- */
     @media print {
-      @page { size: letter; margin: 0.5in 0.6in; }
+      @page { size: letter; margin: 0.42in 0.55in; }
       html, body {
         background: #fff; color: #000;
         font-family: Georgia, "Times New Roman", serif;
-        font-size: 10.3pt; line-height: 1.32;
+        font-size: 9.8pt; line-height: 1.24;
         padding: 0; margin: 0;
       }
       .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; border-radius: 0; background: #fff; }
@@ -159,10 +159,12 @@
           <span class="job-dates">Los Angeles, CA · Present</span>
         </div>
         <ul class="bullets">
-          <li>Serve as the City's <b>cloud</b> subject matter expert for <b>AWS</b> and <b>Azure</b>, advising on cloud services and guiding the City's cloud adoption as its footprint grows</li>
-          <li>Maintain the City's evolving <b>AWS</b> and <b>Azure cloud infrastructure</b>, support architecture decisions, and administer planned service and feature upgrades as new capabilities are introduced</li>
+          <li>Co administer the City's <b>AWS</b>, <b>Azure</b> and <b>Google Cloud</b> environments as the team's cloud subject matter expert, alongside Systems Specialist duties</li>
+          <li>Designed, built and run a production service desk dashboard on the City's AWS account with <b>Terraform</b> (about 38 resources): <b>EventBridge Scheduler</b> and <b>Lambda</b> pull the Freshservice API every 5 minutes, API key in <b>Secrets Manager</b>, private <b>S3</b> behind <b>CloudFront</b> with an IP allowlist, <b>CloudWatch</b> alarms with <b>SNS</b> alerting</li>
+          <li>Found an abandoned vendor <b>Google Cloud</b> project billing $1,300 to $1,800 a month, traced every dependent service, protected a chatbot sharing the account, and shut it down the same day, stopping about <b>$15,600 to $21,600 a year</b></li>
+          <li>Manage City iPad fleets through <b>Microsoft Intune</b>, deploying apps and device settings to City mobile devices</li>
           <li>Led the citywide multifunction printer (<b>MFP</b>) refresh end to end: ran the <b>RFP</b> from posting through vendor selection, delivery, and City staff training, held vendor meetings, configured the <b>print server</b>, and scoped <b>Active Directory</b> print groups, deploying to the entire City with zero downtime and upgrading the production repro printer fleet in the same effort</li>
-          <li>Led part of the City's <b>ticket management system</b> migration, adding automation and self service workflows that reduced <b>Tier 0 tickets by 30%</b> and let staff resolve common requests without IT intervention</li>
+          <li>Led part of the City's <b>ticket management system</b> migration, adding automation and self service workflows that turned historical tickets into about 50 knowledge base articles, cutting <b>Tier 0 resolution time by about 30%</b> and letting staff resolve common requests without IT intervention</li>
           <li>Provide technical support for the City's <b>LAN/WAN</b> and computer systems, troubleshooting network, server, workstation, and peripheral issues across a citywide municipal footprint serving over 500 users in 10+ departments</li>
           <li>Maintain user accounts, email accounts, and access rights across <b>Microsoft 365</b>, <b>Entra ID</b>, and <b>Active Directory</b>, managing group memberships and least privilege access reviews for city staff in every department</li>
           <li>Provide <b>VIP technical support</b> for the City Council, City Manager's Office, department directors, and other members of the City's executive team, resolving time sensitive issues across devices, accounts, meetings, and City systems</li>
@@ -194,7 +196,9 @@
           <li>Administered enterprise identity and <b>SSO</b> as the company's <b>Okta</b> administrator, owning user and group provisioning, access policies aligned with <b>RBAC</b>, application assignments, and prompt deprovisioning at termination across <b>Okta</b>, <b>Google Workspace</b>, and <b>Microsoft 365</b></li>
           <li>Configured and maintained <b>Okta</b> SSO application integrations for the internal <b>SaaS</b> stack, managed application specific permission tiers and access policies, and resolved advanced issues beyond Tier 1 troubleshooting</li>
           <li>Administered the internal <b>SaaS</b> account lifecycle (provisioning, procurement, license reconciliation, onboarding/offboarding) in support of <b>SOX</b> and <b>NIST CSF</b> compliance controls, including access reviews and audit evidence for identity controls</li>
+          <li>Wrote the onboarding and offboarding <b>runbook and SOP</b> around the <b>Greenhouse</b> to <b>Okta</b> flow: HR data prefilled staged accounts for review, then Okta provisioned <b>Google Workspace</b> and assigned birthright and department apps by group</li>
           <li>Managed the IT ticket queue end to end in <b>Jira</b>, documenting resolutions and escalation paths; authored SOPs and knowledge base articles that cut repeat tickets for common issues</li>
+          <li>Managed Apple devices (Mac, iPhone, iPad) in <b>Kandji</b>, maintaining and adding configuration profiles, and Windows devices in <b>Microsoft Intune</b></li>
         </ul>
       </div>
 
@@ -236,10 +240,10 @@
     <section>
       <h2>Technical Skills</h2>
       <div class="skills">
-        <div class="skill-row"><b>Cloud:</b> Microsoft Azure, AWS, multicloud administration, cloud migration, Azure SQL Database, Azure Storage, Docker, Kubernetes (AKS), Azure Container Registry</div>
+        <div class="skill-row"><b>Cloud:</b> Microsoft Azure, AWS, Google Cloud, multicloud administration, cloud migration, Azure SQL Database, Azure Storage, Docker, Kubernetes (AKS), Azure Container Registry</div>
         <div class="skill-row"><b>Automation &amp; IaC:</b> Terraform, GitHub Actions, CI/CD pipelines, Python, Bash, cloud initialization, idempotent deployments</div>
         <div class="skill-row"><b>Identity &amp; Security:</b> Entra ID (Azure AD), IAM, RBAC, Okta, Active Directory, SSO, managed identities, Azure Key Vault, Azure Policy, Defender for Cloud, NSGs, Security+ domains</div>
-        <div class="skill-row"><b>Systems &amp; Networking:</b> Windows, Windows Server, Linux, macOS, Microsoft 365, MobileIron MDM, VNets/subnets, DNS, load balancers, endpoint &amp; patch management, monitoring</div>
+        <div class="skill-row"><b>Systems &amp; Networking:</b> Windows, Windows Server, Linux, macOS, Microsoft 365, Google Workspace, Kandji, Microsoft Intune, MobileIron MDM, VNets/subnets, DNS, load balancers, endpoint &amp; patch management, monitoring</div>
       </div>
     </section>
 
